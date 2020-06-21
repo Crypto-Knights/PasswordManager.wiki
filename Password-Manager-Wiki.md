@@ -13,7 +13,7 @@ Step 1: Head over to https://github.com/Crypto-Knights/PasswordManager/releases 
 Step 2: In your text editor, open two terminals. In the first terminal, cd into the src directory and run the client with npm start. In the other terminal, cd into the api directory and run the command "nodemon server"
 
 Step 3: Direct your browser to localhost:3000
-
+[[https://github.com/Crypto-Knights/PasswordManager/blob/master/Screen%20Shot%202020-06-20%20at%2010.10.19%20PM.png]]
 Step 4: On the top right corner, click sign up and create a user by filling out the necessary fields and minimum password requirements. The password you keep here will be your main password
 
 Step 5: Upon successful account creation, you will be redirected to the login page. From here you may log into your account
