@@ -1,9 +1,8 @@
 # User guide
 
-***
+
 
 ## Step 1: 
-***
 Head over to https://github.com/Crypto-Knights/PasswordManager/releases and download are most recent release!
 
 
