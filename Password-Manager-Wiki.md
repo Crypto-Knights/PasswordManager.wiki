@@ -1,17 +1,21 @@
-User guide
+# User guide
 
 ***
 
-Step 1: Head over to https://github.com/Crypto-Knights/PasswordManager/releases and download are most recent release!
-
+Step 1: 
 ***
+Head over to https://github.com/Crypto-Knights/PasswordManager/releases and download are most recent release!
 
-Step 2: In your text editor, open two terminals. In the first terminal, cd into the src directory and run the client with npm start. In the other terminal, cd into the api directory and run the command "nodemon server"
+
+
+Step 2:
+***
+In your text editor, open two terminals. In the first terminal, cd into the src directory and run the client with npm start. In the other terminal, cd into the api directory and run the command "nodemon server"
 
 [[https://github.com/Crypto-Knights/PasswordManager/blob/master/Screen%20Shot%202020-06-20%20at%2010.25.47%20PM.png]]
 [[https://github.com/Crypto-Knights/PasswordManager/blob/master/Screen%20Shot%202020-06-20%20at%2010.26.04%20PM.png]]
 
-***
+
 
 Step 3: Direct your browser to localhost:3000
 [[https://github.com/Crypto-Knights/PasswordManager/blob/master/Screen%20Shot%202020-06-20%20at%2010.10.19%20PM.png]]
